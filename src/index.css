@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500&family=Inter:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #9d8665;
+  --color-gold-dark: #63533d;
+  --color-gold-muted: rgba(157, 134, 101, 0.3);
+  --color-ink: #0a0a0a;
+  --color-ink-light: #111111;
+  --color-paper: #e5e5e5;
+  
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+html {
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Luxury micro-interactions */
+::selection {
+  background-color: rgba(157, 134, 101, 0.3);
+  color: #fff;
+}
+
+/* Lenis or smooth scroll utility if we need it */
+.image-mask {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
